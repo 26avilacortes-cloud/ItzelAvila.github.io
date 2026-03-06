@@ -14,58 +14,23 @@ Análisis de datos | Resolución de problemas | Comunicación efectiva | Trabajo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?logo=linkedin)](https://www.linkedin.com/in/itzel-avila-cortés-73b63a2b1)
 
-# Proyectos seleccionados
-## Análisis de embudo y retención para MercadoLibre
-MercadoLibre es una plataforma de e-commerce con millones de usuarios activos, donde la retención es un factor clave para el crecimiento sostenible del negocio. Dentro del equipo de Crecimiento y Retención, el objetivo es maximizar el valor de los usuarios a lo largo del tiempo, identificando fricciones en su experiencia dentro del producto.
-Se analizó el embudo de usuario para identificar puntos de abandono y oportunidades de mejora que incrementen la retención y el crecimiento del negocio.
+# 📂 Proyectos seleccionados
 
-Herramientas y tipo de proyecto
+#### 🛒 Análisis de embudo y retención para MercadoLibre
+MercadoLibre es una plataforma de e-commerce con millones de usuarios activos, donde la retención es un factor clave para el crecimiento sostenible del negocio. Como analista de producto en el equipo de Crecimiento y Retención, el objetivo fue identificar puntos de fuga y oportunidades de mejora que incrementen la retención.
 
-SQL| Construcción del embudo de conversión| Cálculo de tasas de conversión por etapa| Identificación de la mayor caída porcentual| Segmentación por: country,device_category, referral_source| Creación de cohortes de retención
+* **Herramientas y tipo de proyecto:** SQL (PostgreSQL) | Construcción de embudos multietapa usando **CTEs** | Cálculo de tasas de conversión | Análisis de **retención por cohortes**.
+* **Preguntas clave:** ¿En qué etapa se pierden más usuarios? ¿Cuál es la tasa de conversión entre cada etapa clave del embudo? ¿Qué tan bien retenemos a los usuarios a lo largo del tiempo?
+* **Metodología:** Mapear el embudo completo, detectar caídas críticas, analizar comportamiento por cohortes y proponer mejoras accionables.
+* **Conclusiones:** Se detectaron fricciones en el paso de interés a intención de compra; se propusieron estrategias de engagement temprano para mejorar la activación inicial.
 
-## Preguntas clave
-1. ¿En qué etapa se pierden más usuarios?
-2. ¿cuál es la tasa de conversión entre cada etapa clave del embudo?
-3. ¿En qué paso se observa la mayor caída porcentual de usuarios?
-4. ¿Qué tan bien retenemos a los usuarios a lo largo del tiempo?
+---
 
-## Metodología
-* Explorar el esquema y los datos base 
-* Construir el embudo de conversión
-* Calcular tasas y caídas
-* Analizar retención y cohortes
-* Simular mejoras y redactar el informe ejecutivo
+#### 🌆 Movilidad urbana y productividad económica en ciudades de LATAM
+Como analista de datos en el Latin American Development Bank, el objetivo fue evaluar la relación entre la movilidad urbana y la productividad económica para identificar oportunidades de inversión en infraestructura de transporte en América Latina.
 
-## Conclusiones y recomendaciones
-* Existe fricción en el paso de interés a intención de compra; se pierden usuarios antes de mostrar compromiso.
-* La activación inicial es insuficiente para sostener el uso. Se requieren estrategias de engagement temprano.
-
-
-# Movilidad urbana y productividad económica en ciudades de LATAM
-
-Como analista de datos en el Latin American Development Bank, el objetivo es evaluar la relación entre la movilidad urbana y la productividad económica en las principales ciudades de América Latina. El análisis busca identificar oportunidades de inversión en infraestructura de transporte que impulsen el crecimiento económico y mejoren el bienestar de la población.
-
-Habilidades y tipo de proyecto
-
-Jupyter Notebook| Python: pandas, numpy, seaborn, matplotlib
-
-
-## Preguntas clave
-
-1. ¿Qué ciudades de América Latina presentan alta congestión y baja productividad económica?
-2. ¿Cuáles muestran los mejores indicadores combinados (movilidad eficiente y economía fuerte)?
-3. ¿Qué variables parecen tener una relación más fuerte con el desarrollo urbano?
-
-   
-## Metodología
-
-* Exploración, limpieza y estandarización de los datasets.
-* Filtrado del periodo 2024 y cálculo de métricas agregadas por ciudad.
-* Integración de datos de movilidad y economía en un dataset unificado.
-* Análisis exploratorio, visualización de resultados y elaboración de conclusiones.
-
-## Conclusiones y recomendaciones
-
-Un mayor ingreso per cápita suele venir acompañado de mayor motorización, actividad económica intensa y concentración urbana, lo que puede elevar la congestión si la infraestructura no crece al mismo ritmo.
-
-
+* **Habilidades y tipo de proyecto:** Jupyter Notebook | Python (Pandas, NumPy, Seaborn, Matplotlib).
+* **Fuentes de datos:** **TomTom Traffic Index** (tráfico) y **OECD Cities** (economía).
+* **Preguntas clave:** ¿Qué ciudades presentan alta congestión y baja productividad? ¿Qué variables tienen una relación más fuerte con el desarrollo urbano?
+* **Metodología:** Limpieza y unión de datasets heterogéneos, estandarización de datos de ciudades de LATAM y análisis exploratorio visual (EDA).
+* **Conclusiones:** Se identificaron ciudades críticas con economía fuerte pero movilidad ineficiente, priorizándolas para futuras inversiones del banco.
